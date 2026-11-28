@@ -1,5 +1,6 @@
 User-agent: *
 Disallow: /v6-plny-web/
+Disallow: /nahlad-coming-soon/
 Disallow: /en/
 Disallow: /fr/
 Disallow: /sk/
