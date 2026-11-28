@@ -1,2 +1,5 @@
 User-agent: *
-Disallow: /
+Disallow: /v6-plny-web/
+Disallow: /en/
+Disallow: /fr/
+Disallow: /sk/
