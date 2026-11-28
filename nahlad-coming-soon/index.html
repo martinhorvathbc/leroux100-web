@@ -61,23 +61,30 @@ body:before{ /* zrno papiera */
 
 /* motto */
 .motto{margin:46px auto 0}
-.motto h1{font-family:var(--didone);font-weight:400;font-style:italic;font-size:clamp(25px,8.3vw,74px);line-height:1.06;letter-spacing:-.005em;color:var(--ink)}
-.motto h1 span{display:block;white-space:nowrap}
+.motto h1{font-family:var(--didone);font-weight:400;font-style:italic;font-size:clamp(24px,7.9vw,74px);line-height:1.06;letter-spacing:-.005em;color:var(--ink)}
+.motto h1>span{display:block;white-space:nowrap}
+.motto .ap{font-family:var(--serif);font-style:italic;font-weight:400;font-size:1.02em;margin:0 .03em 0 .01em}
 .motto p{margin-top:14px;font-size:17px}
 .voice{display:block;width:min(320px,80%);height:34px;margin:26px auto 0;color:var(--plum);overflow:visible}
 .voice path{fill:none;stroke:currentColor;stroke-width:1.1;stroke-linecap:round}
 
-/* odpočet */
-.count{margin:52px auto 0;padding:30px 0 0;border-top:1px solid rgba(160,124,60,.45);max-width:520px}
-.kick{font-family:var(--didone);font-size:12px;letter-spacing:.42em;padding-left:.42em;color:var(--plum);text-transform:uppercase}
-.date{margin-top:10px;font-size:17px;color:var(--ink2)}
-.date [lang=en]{color:var(--ink3)}
-.days{margin-top:18px;display:flex;align-items:baseline;justify-content:center;gap:14px}
-.days b{font-family:var(--didone);font-weight:400;font-size:clamp(76px,22vw,128px);line-height:.9;font-variant-numeric:lining-nums tabular-nums;color:var(--ink)}
-.days span{font-size:17px;text-align:left;line-height:1.25;color:var(--ink2)}
-.days span i{display:block;color:var(--ink3)}
-.hms{margin-top:12px;font-family:var(--didone);font-size:18px;letter-spacing:.12em;color:var(--ink2);font-variant-numeric:lining-nums tabular-nums}
-.hms small{font-family:var(--serif);font-size:13px;letter-spacing:.04em;color:var(--ink3);margin:0 .5em 0 .15em}
+/* storočnica */
+.cent{margin:56px auto 0;padding-top:34px;border-top:1px solid rgba(160,124,60,.45);max-width:560px}
+.kick{font-family:var(--didone);font-size:12.5px;letter-spacing:.42em;padding-left:.42em;color:var(--plum);text-transform:uppercase}
+.hundred{font-family:var(--didone);font-weight:400;font-variation-settings:"opsz" 14;font-size:clamp(120px,40vw,230px);line-height:.86;margin-top:14px;color:var(--plum);font-variant-numeric:lining-nums;letter-spacing:-.01em}
+.ans{margin-top:6px;font-family:var(--didone);font-size:20px;letter-spacing:.18em;padding-left:.18em;color:var(--ink)}
+.ans i{font-family:var(--serif);letter-spacing:.04em;font-size:19px}
+.died{margin-top:18px;font-size:18px;color:var(--ink)}
+.died [lang=en]{display:block;font-size:16px}
+.nuit{margin-top:22px;display:flex;flex-direction:column;align-items:center;gap:2px;font-size:17px;color:var(--ink2)}
+.nuit b{font-family:var(--didone);font-weight:500;font-size:14px;letter-spacing:.38em;padding-left:.38em;color:var(--ink);margin-bottom:4px}
+
+/* dni do otvorenia webu */
+.count{margin:50px auto 0;padding-top:34px;border-top:1px solid rgba(160,124,60,.45);max-width:520px}
+.days b{display:block;font-family:var(--didone);font-weight:400;font-variation-settings:"opsz" 14;font-size:clamp(64px,19vw,104px);line-height:.9;font-variant-numeric:lining-nums;color:var(--ink)}
+.lbl{margin-top:12px;font-size:18px;line-height:1.4;color:var(--ink)}
+.lbl span{display:block}
+.opn{margin-top:8px;font-size:15px;color:var(--ink3)}
 
 /* Gaston */
 .gaston{margin:60px auto 0;display:flex;flex-direction:column;align-items:center}
@@ -148,19 +155,23 @@ footer .dom{margin-top:14px;font-size:12px;letter-spacing:.3em;padding-left:.3em
   </figure>
 
   <section class="motto">
-    <h1><span>Ce n’est pas un masque.</span><span>C’est une voix.</span></h1>
+    <h1><span>Ce n<span class="ap">’</span>est pas un masque.</span><span>C<span class="ap">’</span>est une voix.</span></h1>
     <p lang="en">It is not a mask. It is a voice.</p>
     <svg class="voice" viewBox="0 0 320 34" aria-hidden="true"><path id="vlna" d="M0 17 L320 17"/></svg>
   </section>
 
-  <section class="count" aria-label="Compte à rebours · Countdown">
-    <div class="kick">Nuit Leroux · cent ans</div>
-    <div class="date">15 avril 2027 <span lang="en">· 15 April 2027</span></div>
-    <div class="days" aria-live="off">
-      <b id="d">–</b>
-      <span>jours<i lang="en">days</i></span>
-    </div>
-    <div class="hms"><span id="h">–</span><small>h</small><span id="m">–</span><small>min</small><span id="s">–</span><small>s</small></div>
+  <section class="cent" aria-label="Centenaire · Centenary">
+    <div class="kick">Centenaire · <span lang="en">Centenary</span></div>
+    <div class="hundred">100</div>
+    <div class="ans">ans · <i lang="en">years</i></div>
+    <div class="died"><span class="nw">Gaston Leroux † 15 avril 1927</span> <span class="nw">– 15 avril 2027</span><span lang="en">Gaston Leroux died on 15 April 1927</span></div>
+    <div class="nuit"><b>NUIT LEROUX</b><span class="nw">15 avril 2027 · 20 h</span><span lang="en" class="nw">15 April 2027 · 8 pm CEST</span></div>
+  </section>
+
+  <section class="count" aria-label="Ouverture du site · Website opening">
+    <div class="days"><b id="d">–</b></div>
+    <div class="lbl"><span id="lfr">jours jusqu’à l’ouverture du site</span><span lang="en" id="len">days until the website opens</span></div>
+    <div class="opn">31 décembre 2026 · <span lang="en">31 December 2026</span></div>
   </section>
 
   <section class="gaston">
@@ -173,12 +184,11 @@ footer .dom{margin-top:14px;font-size:12px;letter-spacing:.3em;padding-left:.3em
   </section>
 
   <section class="info">
-    <p class="open"><span class="nw">Le site ouvre le 31 décembre 2026</span><span class="sep"> · </span><span lang="en" class="nw">The website opens on 31 December 2026</span></p>
     <p>Théâtres&nbsp;: informations sur la licence sur demande<br><span lang="en">Theatres: licence information on request</span><br><a href="mailto:william@brandconsulting.sk?subject=LEROUX100">william@brandconsulting.sk</a></p>
   </section>
 
   <footer>
-    <div><span class="nw">Avec la Famille Gaston Leroux</span><span class="sep"> · </span><span lang="en" class="nw">With the Famille Gaston Leroux</span></div>
+    <div><span class="nw">Avec la Famille Gaston Leroux</span><span class="sep"> · </span><span lang="en" class="nw">With the Gaston Leroux family</span></div>
     <div class="bc"><span class="nw">BRAND CONSULTING S.&nbsp;R.&nbsp;O.</span> <span class="nw">BRATISLAVA</span></div>
     <div class="dom">LEROUX100.COM</div>
   </footer>
@@ -192,18 +202,15 @@ footer .dom{margin-top:14px;font-size:12px;letter-spacing:.3em;padding-left:.3em
   if(img.complete) go(); else {img.addEventListener("load",go); img.addEventListener("error",go)}
   setTimeout(go,2500);
 
-  // odpočet do 15. 4. 2027, polnoc v Paríži (SELČ)
-  var target=Date.parse("2027-04-15T00:00:00+02:00");
-  var el={d:document.getElementById("d"),h:document.getElementById("h"),m:document.getElementById("m"),s:document.getElementById("s")};
-  function pad(x){return (x<10?"0":"")+x}
+  // dni do spustenia plného webu 31. 12. 2026 (polnoc v Bratislave a Paríži, SEČ)
+  var target=Date.parse("2026-12-31T00:00:00+01:00");
+  var dEl=document.getElementById("d"), lfr=document.getElementById("lfr"), len=document.getElementById("len");
   function tick(){
-    var left=Math.max(0,Math.floor((target-Date.now())/1000));
-    el.d.textContent=Math.floor(left/86400);
-    el.h.textContent=pad(Math.floor(left%86400/3600));
-    el.m.textContent=pad(Math.floor(left%3600/60));
-    el.s.textContent=pad(left%60);
+    var days=Math.max(0,Math.ceil((target-Date.now())/86400000));
+    dEl.textContent=days;
+    if(days===1){lfr.textContent="jour jusqu’à l’ouverture du site";len.textContent="day until the website opens"}
   }
-  tick(); setInterval(tick,1000);
+  tick(); setInterval(tick,60000);
 
   // hlas: tenká linka, ktorá dýcha
   var p=document.getElementById("vlna");
