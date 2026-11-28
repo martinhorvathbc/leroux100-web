@@ -70,7 +70,8 @@ body:before{ /* zrno papiera */
 
 /* päta */
 footer{font-size:13px;line-height:1.7;color:var(--ink3)}
-footer .bc{font-family:var(--didone);font-size:11px;letter-spacing:.24em;padding-left:.24em;margin-top:2px;color:var(--ink2)}
+footer .bc a{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;text-decoration-color:rgba(95,77,69,.35);transition:text-decoration-color .2s,color .2s}
+footer .bc a:hover,footer .bc a:focus-visible{color:var(--plum);text-decoration-color:var(--plum)}
 
 @media (max-width:560px){
   footer .sep{display:none}
@@ -111,7 +112,7 @@ footer .bc{font-family:var(--didone);font-size:11px;letter-spacing:.24em;padding
 
   <footer>
     <div class="fam"><span class="nw">Avec la Famille Gaston Leroux</span><span class="sep"> · </span><span lang="en" class="nw">With the Gaston Leroux family</span></div>
-    <div class="bc">BRAND CONSULTING S.&nbsp;R.&nbsp;O.</div>
+    <div class="bc"><a href="https://www.brandconsulting.sk" target="_blank" rel="noopener">Brand Consulting s.&nbsp;r.&nbsp;o.</a></div>
   </footer>
 
 </main>
