@@ -99,6 +99,15 @@ footer{margin:52px auto 0;padding-top:22px;border-top:1px solid rgba(160,124,60,
 footer .bc{font-family:var(--didone);font-size:12px;letter-spacing:.28em;padding-left:.28em;margin-top:6px;color:var(--ink2)}
 footer .dom{margin-top:14px;font-size:12px;letter-spacing:.3em;padding-left:.3em}
 
+.nw{white-space:nowrap}
+.name .nw+.nw:before{content:"· ";}
+@media (max-width:560px){
+  .name{letter-spacing:.2em;padding-left:.2em;line-height:1.8}
+  .name .nw{display:block}.name .nw+.nw:before{content:none}
+  .info .open .nw,footer .nw{display:block}.sep{display:none}
+  footer .bc{letter-spacing:.2em;padding-left:.2em;line-height:1.9}
+  footer .bc .nw{display:block}
+}
 @media (min-width:900px){
   body{font-size:19px}
   .sheet{max-width:980px;padding:44px 48px 56px}
@@ -157,20 +166,20 @@ footer .dom{margin-top:14px;font-size:12px;letter-spacing:.3em;padding-left:.3em
   <section class="gaston">
     <div class="medal"><img src="gaston_portrait.jpg" width="403" height="578" alt="Portrait de Gaston Leroux"></div>
     <div class="txt">
-      <div class="name">GASTON LEROUX · 1868 – 1927</div>
+      <div class="name"><span class="nw">GASTON LEROUX</span> <span class="nw">1868 – 1927</span></div>
       <p class="who"><span>L’homme qui a donné au monde « Le Fantôme de l’Opéra ».</span> <span lang="en">The man who gave the world The Phantom of the Opera.</span></p>
       <div class="credit">Portrait · Famille Gaston Leroux</div>
     </div>
   </section>
 
   <section class="info">
-    <p class="open">Le site ouvre le 31 décembre 2026 · <span lang="en">The website opens on 31 December 2026</span></p>
+    <p class="open"><span class="nw">Le site ouvre le 31 décembre 2026</span><span class="sep"> · </span><span lang="en" class="nw">The website opens on 31 December 2026</span></p>
     <p>Théâtres&nbsp;: informations sur la licence sur demande<br><span lang="en">Theatres: licence information on request</span><br><a href="mailto:william@brandconsulting.sk?subject=LEROUX100">william@brandconsulting.sk</a></p>
   </section>
 
   <footer>
-    <div>Avec la Famille Gaston Leroux · <span lang="en">With the Famille Gaston Leroux</span></div>
-    <div class="bc">BRAND CONSULTING S. R. O. · BRATISLAVA</div>
+    <div><span class="nw">Avec la Famille Gaston Leroux</span><span class="sep"> · </span><span lang="en" class="nw">With the Famille Gaston Leroux</span></div>
+    <div class="bc"><span class="nw">BRAND CONSULTING S.&nbsp;R.&nbsp;O.</span> <span class="nw">BRATISLAVA</span></div>
     <div class="dom">LEROUX100.COM</div>
   </footer>
 
