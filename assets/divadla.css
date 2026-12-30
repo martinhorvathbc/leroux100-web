@@ -10,7 +10,7 @@
 .dv-hero .lead b{font-weight:inherit;color:var(--c-ochre2)}
 .dv-hero .eb{text-shadow:0 1px 12px #000}
 .dv-credit{position:absolute;right:24px;top:20px;z-index:1;margin:0;font-family:Inter,system-ui,sans-serif;font-size:13px;letter-spacing:.03em;color:#e9e2d6;background:rgba(5,2,2,.72);padding:5px 10px}
-.dv-way{padding:30px 0 6px}
+.dv-way{padding-top:30px;padding-bottom:40px}
 .dv-way .way{border-top:0}
 .dv-head{max-width:820px}
 .dv-hero .btn,.dv-end .btn,.dv-svet .btn,.dv-zaujem .btn,.dv-lepka{font-family:Inter,system-ui,sans-serif;font-size:15px;font-weight:600;letter-spacing:.02em;text-transform:none}
@@ -39,7 +39,7 @@
 .dv-f1{grid-column:span 7;aspect-ratio:16/9}.dv-f2{grid-column:span 5}
 .dv-fotky.dv-tri .dv-f1{grid-column:span 12;aspect-ratio:34/9.2}
 .dv-fotky.dv-tri .dv-f2,.dv-fotky.dv-tri .dv-f3{grid-column:span 6;aspect-ratio:16/9}
-.dv-fcap{max-width:none;margin:12px 20px 0;font-family:Inter,system-ui,sans-serif;font-size:14px;color:#c9bda6}
+.dv-fcap{max-width:none;margin:12px 20px 0;padding-bottom:28px;font-family:Inter,system-ui,sans-serif;font-size:14px;color:#c9bda6}
 /* prečo */
 .dv-preco{list-style:none;margin:48px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0 64px}
 .dv-preco li{border-top:1px solid var(--c-rule);padding:26px 0 38px}
@@ -102,7 +102,7 @@
  .dv-preco{grid-template-columns:1fr}.dv-preco li{padding-bottom:28px}
  .dv-svet .wrap{padding-top:90px;padding-bottom:90px}.dv-tituly{gap:6px 20px}
  .dv-form{grid-template-columns:1fr;padding:24px 20px 26px}
- .dv-lepka{left:16px;right:16px;bottom:14px;text-align:center}
+ .dv-lepka{left:16px;right:16px;bottom:14px;width:auto;text-align:center}
 }
 @media (max-width:620px){.dv-dos{grid-template-columns:1fr;gap:28px}.dv-list p{min-height:0}}
 @media (prefers-reduced-motion:reduce){.dv-hero>video{display:none}.dv-play,.dv-ring,.dv-lepka{transition:none}}

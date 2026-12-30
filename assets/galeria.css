@@ -58,4 +58,5 @@ a.lb:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 @media (max-width:760px){.lbx{padding:56px 8px 16px}.lbx .pv,.lbx .nx{top:auto;bottom:14px;transform:none}.lbx img{max-height:calc(100vh - 170px)}}
 body.lb-open{overflow:hidden}
 
-@media (min-width:1200px){.gal.tri{--rh:290px}}
+/* Montmartre: dve fotky na celú šírku riadka */
+@media (min-width:761px){.gal.tri{display:grid;grid-template-columns:1.125fr 1.2953fr}.gal.tri::after{display:none}.gal.tri figure{max-width:none}}
